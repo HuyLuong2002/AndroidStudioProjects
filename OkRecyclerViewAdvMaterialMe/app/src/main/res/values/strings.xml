@@ -1,0 +1,72 @@
+<!--
+  Copyright 2016 Google Inc.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Material Me!</string>
+    <string name="title_placeholder">Title</string>
+    <string name="news_label">News</string>
+    <string name="sports_info_placeholder">Here is some news</string>
+    <string name="sports_image">Product Categry Image</string>
+    <string name="filler_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
+        vitae semper quam. In a metus ut nisl pharetra hendrerit et a leo. Curabitur nec sapien
+        odio. Vestibulum a mollis felis. Cras molestie felis nibh, ut maximus mauris feugiat
+        tincidunt. Curabitur ultricies eros sed ipsum pulvinar vehicula. Maecenas volutpat,
+        massa sit amet aliquam eleifend, massa lorem tempor sapien, eget finibus massa dolor
+        molestie lorem. Suspendisse at purus mauris. Proin nibh ligula, suscipit vel pharetra
+        posuere, bibendum id lorem.</string>
+
+    <string-array name="productCategory_titles">
+        <item>Category 1</item>
+        <item>Category 2</item>
+        <item>Category 3</item>
+        <item>Category 4</item>
+        <item>Category 5</item>
+        <item>Category 6</item>
+        <item>Category 7</item>
+        <item>Category 8</item>
+        <item>Category 9</item>
+        <item>Category 10</item>
+        <item>Category 11</item>
+    </string-array>
+
+    <string-array name="productCategory_info">
+        <item>Here is some Category 1 news!</item>
+        <item>Here is some Category 2 news!</item>
+        <item>Here is some Category 3 news!</item>
+        <item>Here is some Category 4 news!</item>
+        <item>Here is some Category 5 news!</item>
+        <item>Here is some Category 6 news!</item>
+        <item>Here is some Category 7 news!</item>
+        <item>Here is some Category 8 news!</item>
+        <item>Here is some Category 9 news!</item>
+        <item>Here is some Category 10 news!</item>
+        <item>Here is some Category 11 news!</item>
+    </string-array>
+
+    <array name="sports_images">
+        <item>https://file.hstatic.net/200000455999/file/y_nghia_hoa_hong_7e35a0e79bfa46efa3a257bf4cd3ae58_grande.png</item>
+        <item>https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bright_red_tomato_and_cross_section02.jpg/280px-Bright_red_tomato_and_cross_section02.jpg</item>
+        <item>https://www.hasfarmgreens.com/wp-content/uploads/2021/07/Khoai-tay-2.jpg</item>
+        <item>https://dalatfarm.net/wp-content/uploads/2021/07/khoai-lang-mat-dalat.jpg</item>
+        <item>https://product.hstatic.net/1000282430/product/du-du-do_a925cf1dca944fa5aea5fafa75c85656.jpg</item>
+        <item>https://kinhte.congthuong.vn/stores/news_dataimages/2023/092023/24/15/in_article/khoai-mon20230924150703.jpg?rt=20230924150704</item>
+        <item>https://bizweb.dktcdn.net/thumb/grande/100/390/808/products/nho-xanh-autumn-crisp-uc.jpg?v=1632330310953</item>
+        <item>https://fresco.vn/public/upload/product/cam-sanh-loai-2-kg-H99WFTzMfg.jpg</item>
+        <item>https://cdn.tgdd.vn/Products/Images/8788/223036/bhx/quyt-mini-hop-500g-15-18-trai-202211281513087051.jpg</item>
+        <item>https://newfreshfoods.com.vn/datafiles/3/2018-02-27/16100958642348_tao-do-my-red-delicious-size-36-44.jpg</item>
+        <item>https://cdn.tgdd.vn/Products/Images/8788/239401/bhx/mang-cut-tui-1kg-8-10-trai-202207042041384737.jpg</item>
+    </array>
+
+</resources>

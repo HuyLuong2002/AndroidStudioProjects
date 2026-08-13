@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="yes">Visite MOMA</string>
+    <string name="cancel">Not Now</string>
+</resources>

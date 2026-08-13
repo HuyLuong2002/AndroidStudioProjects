@@ -1,0 +1,16 @@
+com.example.android.recyclerview.app-constraintlayout-1.1.3-0 C:\Users\ACER\.gradle\caches\transforms-3\13e16167675b0703369ad876dcfd0cfb\transformed\constraintlayout-1.1.3\res
+com.example.android.recyclerview.app-transition-1.0.0-1 C:\Users\ACER\.gradle\caches\transforms-3\16d8bc9bca92d3e65507a5edaa5e582a\transformed\transition-1.0.0\res
+com.example.android.recyclerview.app-cardview-1.0.0-2 C:\Users\ACER\.gradle\caches\transforms-3\1f624a3ec658e1a90eb17b72d8f4e5aa\transformed\cardview-1.0.0\res
+com.example.android.recyclerview.app-recyclerview-1.0.0-3 C:\Users\ACER\.gradle\caches\transforms-3\33d809cb016f59c870b9198a81faa47b\transformed\recyclerview-1.0.0\res
+com.example.android.recyclerview.app-coordinatorlayout-1.0.0-4 C:\Users\ACER\.gradle\caches\transforms-3\3fa6512a9d4dee4adc600ab35404b8df\transformed\coordinatorlayout-1.0.0\res
+com.example.android.recyclerview.app-appcompat-1.0.0-5 C:\Users\ACER\.gradle\caches\transforms-3\595554068089cefae14d0743ab5097a6\transformed\appcompat-1.0.0\res
+com.example.android.recyclerview.app-core-1.0.0-6 C:\Users\ACER\.gradle\caches\transforms-3\bc4d254bce854ebb5062adbada3ada25\transformed\core-1.0.0\res
+com.example.android.recyclerview.app-material-1.0.0-7 C:\Users\ACER\.gradle\caches\transforms-3\ce3810c75c25af62618df9e3cfe877ad\transformed\material-1.0.0\res
+com.example.android.recyclerview.app-pngs-8 E:\AndroidStudioProjects\OkRecyclerView\app\build\generated\res\pngs\debug
+com.example.android.recyclerview.app-resValues-9 E:\AndroidStudioProjects\OkRecyclerView\app\build\generated\res\resValues\debug
+com.example.android.recyclerview.app-rs-10 E:\AndroidStudioProjects\OkRecyclerView\app\build\generated\res\rs\debug
+com.example.android.recyclerview.app-mergeDebugResources-11 E:\AndroidStudioProjects\OkRecyclerView\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.android.recyclerview.app-mergeDebugResources-12 E:\AndroidStudioProjects\OkRecyclerView\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.android.recyclerview.app-merged_res-13 E:\AndroidStudioProjects\OkRecyclerView\app\build\intermediates\merged_res\debug
+com.example.android.recyclerview.app-debug-14 E:\AndroidStudioProjects\OkRecyclerView\app\src\debug\res
+com.example.android.recyclerview.app-main-15 E:\AndroidStudioProjects\OkRecyclerView\app\src\main\res

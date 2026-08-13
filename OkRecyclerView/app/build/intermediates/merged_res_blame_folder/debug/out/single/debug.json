@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_studentlist_item.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/studentlist_item.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_employee_item.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/employee_item.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_activity_book_list.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/activity_book_list.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_book_list_item.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/book_list_item.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable-xhdpi_ic_add_for_fab.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable-xhdpi/ic_add_for_fab.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/menu_menu_main.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_activity_employee_list.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/activity_employee_list.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_content_main.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable-mdpi_ic_add_for_fab.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable-mdpi/ic_add_for_fab.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_wordlist_item.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/wordlist_item.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_activity_main.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable-hdpi_ic_add_for_fab.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable-hdpi/ic_add_for_fab.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/drawable-xxhdpi_ic_add_for_fab.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/drawable-xxhdpi/ic_add_for_fab.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.recyclerview.app-merged_res-13:/layout_activity_second.xml.flat",
+        "source": "com.example.android.recyclerview.app-main-15:/layout/activity_second.xml"
+    }
+]

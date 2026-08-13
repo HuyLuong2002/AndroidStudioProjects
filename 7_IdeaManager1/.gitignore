@@ -1,0 +1,9 @@
+*.iml
+.gradle
+/local.properties
+/.book/workspace.xml
+/.book/libraries
+.DS_Store
+/build
+/captures
+.externalNativeBuild

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Multi Notes</string>
+    <string name="enable">Enable Notifications</string>
+    <string name="disable">Disable Notifications</string>
+</resources>

@@ -1,0 +1,80 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.android.recyclerview"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+8-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:5:5-35:19
+12        android:allowBackup="true"
+12-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:6:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\bc4d254bce854ebb5062adbada3ada25\transformed\core-1.0.0\AndroidManifest.xml:22:18-86
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:icon="@mipmap/ic_launcher"
+16-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:7:9-43
+17        android:label="@string/app_name"
+17-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:8:9-41
+18        android:roundIcon="@mipmap/ic_launcher_round"
+18-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:9:9-54
+19        android:supportsRtl="true"
+19-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:10:9-35
+20        android:testOnly="true"
+21        android:theme="@style/AppTheme" >
+21-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:11:9-40
+22        <activity
+22-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:12:9-16:20
+23            android:name="com.example.android.recyclerview.BookListActivity"
+23-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:12:19-51
+24            android:exported="true"
+24-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:15:13-36
+25            android:label="@string/app_name"
+25-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:13:13-45
+26            android:theme="@style/AppTheme.NoActionBar" >
+26-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:14:13-56
+27        </activity>
+28        <activity
+28-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:18:9-26:20
+29            android:name="com.example.android.recyclerview.StudentActivity"
+29-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:18:19-50
+30            android:exported="true"
+30-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:21:13-36
+31            android:label="@string/app_name"
+31-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:19:13-45
+32            android:theme="@style/AppTheme.NoActionBar" >
+32-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:20:13-56
+33            <intent-filter>
+33-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:22:13-25:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:23:17-69
+34-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:23:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:24:17-77
+36-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:24:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity android:name="com.example.android.recyclerview.WordActivity" />
+39-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:28:9-50
+39-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:28:19-47
+40        <activity
+40-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:29:9-34:20
+41            android:name="com.example.android.recyclerview.EmployeeListActivity"
+41-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:30:13-49
+42            android:exported="true"
+42-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:33:13-36
+43            android:label="@string/app_name"
+43-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:31:13-45
+44            android:theme="@style/AppTheme.NoActionBar" >
+44-->E:\AndroidStudioProjects\OkRecyclerView\app\src\main\AndroidManifest.xml:32:13-56
+45        </activity>
+46    </application>
+47
+48</manifest>
